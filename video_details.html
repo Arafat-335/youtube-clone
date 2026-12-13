@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/custom.css') }}">
+
+</head>
+
+<body>
+    <header>
+        <nav class="navbar bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand">Youtube</a>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-secondary" type="submit">Search</button>
+                </form>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- START - VIDEOS ROW -->
+        <section>
+            <div class="container py-3">
+                <div class="row">
+                    <div class="col-md-9">
+                        <div class="card p-2 border-0">
+                            <img src="{{ url_for('static', filename='thumbnails/20.jpg') }}"
+                                class="card-img-top rounded" alt="...">
+                            <div class="card-body">
+                                <p class="m-0 fs-3 fw-semibold">LYRICAL: Humraah | Malang | Aditya R K, Disha P Anil K
+                                    Kunal K |
+                                    Sachet T | Mohit S
+                                </p>
+
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <!-- CHANNEL INFO -->
+                                    <div class="d-flex justify-content-start gap-3 my-3">
+                                        <div>
+                                            <img src="{{ url_for('static', filename='img/default_profile.jpg') }}"
+                                                class="rounded-circle" alt="..." width="50" height="50">
+                                        </div>
+                                        <div>
+                                            <p class="m-0 fs-5 text-muted">T Series</p>
+                                            <div class="d-flex justify-content-start gap-1">
+                                                <p class="m-0 text-muted">1.2M views,</p>
+                                                <p class="m-0 text-muted">1 day ago</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- LIKE, DISLIKE -->
+                                    <div class="d-flex justify-content-start gap-2">
+                                        <div class="reaction_btn" data-bs-toggle="tooltip" data-bs-placement="top"
+                                            data-bs-title="Like this video">
+                                            <i class='bx bx-like fs-4'></i>
+                                        </div>
+
+                                        <div class="reaction_btn" data-bs-toggle="tooltip" data-bs-placement="top"
+                                            data-bs-title="Dislike this video">
+                                            <i class='bx bx-dislike fs-4'></i>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <!-- VIDEO DESCRIPTION -->
+                                <div class="card">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Video Description</h5>
+                                        <p class="card-text">This is a sample video description. It provides information
+                                            about the video content, including details about the creators, the context
+                                            of the video, and any relevant links or resources.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card p-2 border-0 yt-card">
+                            <img src="{{ url_for('static', filename='thumbnails/20.jpg') }}"
+                                class="card-img-top rounded" alt="...">
+                            <div class="card-body">
+                                <p class="m-0 fs_sm fw-semibold">LYRICAL: Humraah | Malang | Aditya R K, Disha P Anil K
+                                    Kunal K |
+                                    Sachet T | Mohit S
+                                </p>
+                                <p class="m-0 fs-sm text-muted">T Series</p>
+                                <div class="d-flex justify-content-between">
+                                    <p class="m-0 fs_xs text-muted">1.2M views</p>
+                                    <p class="m-0 fs_xs text-muted">1 day ago</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card p-2 border-0 yt-card">
+                            <img src="{{ url_for('static', filename='thumbnails/20.jpg') }}"
+                                class="card-img-top rounded" alt="...">
+                            <div class="card-body">
+                                <p class="m-0 fs_sm fw-semibold">LYRICAL: Humraah | Malang | Aditya R K, Disha P Anil K
+                                    Kunal K |
+                                    Sachet T | Mohit S
+                                </p>
+                                <p class="m-0 fs-sm text-muted">T Series</p>
+                                <div class="d-flex justify-content-between">
+                                    <p class="m-0 fs_xs text-muted">1.2M views</p>
+                                    <p class="m-0 fs_xs text-muted">1 day ago</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card p-2 border-0 yt-card">
+                            <img src="{{ url_for('static', filename='thumbnails/20.jpg') }}"
+                                class="card-img-top rounded" alt="...">
+                            <div class="card-body">
+                                <p class="m-0 fs_sm fw-semibold">LYRICAL: Humraah | Malang | Aditya R K, Disha P Anil K
+                                    Kunal K |
+                                    Sachet T | Mohit S
+                                </p>
+                                <p class="m-0 fs-sm text-muted">T Series</p>
+                                <div class="d-flex justify-content-between">
+                                    <p class="m-0 fs_xs text-muted">1.2M views</p>
+                                    <p class="m-0 fs_xs text-muted">1 day ago</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="row">
+                    <div class="col-md-4">
+                        <div class="card p-2 border-0 yt-card">
+                            <img src="{{ url_for('static', filename='thumbnails/20.jpg') }}"
+                                class="card-img-top rounded" alt="...">
+                            <div class="card-body">
+                                <p class="m-0 fs-md fw-semibold">LYRICAL: Humraah | Malang | Aditya R K, Disha P Anil K
+                                    Kunal K |
+                                    Sachet T | Mohit S
+                                </p>
+                                <p class="m-0 fs-sm text-muted">T Series</p>
+                                <div class="d-flex justify-content-between">
+                                    <p class="m-0 text-muted">1.2M views</p>
+                                    <p class="m-0 text-muted">1 day ago</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card p-2 border-0 yt-card">
+                            <img src="{{ url_for('static', filename='thumbnails/20.jpg') }}"
+                                class="card-img-top rounded" alt="...">
+                            <div class="card-body">
+                                <p class="m-0 fs-md fw-semibold">LYRICAL: Humraah | Malang | Aditya R K, Disha P Anil K
+                                    Kunal K |
+                                    Sachet T | Mohit S
+                                </p>
+                                <p class="m-0 fs-sm text-muted">T Series</p>
+                                <div class="d-flex justify-content-between">
+                                    <p class="m-0 text-muted">1.2M views</p>
+                                    <p class="m-0 text-muted">1 day ago</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card p-2 border-0 yt-card">
+                            <img src="{{ url_for('static', filename='thumbnails/20.jpg') }}"
+                                class="card-img-top rounded" alt="...">
+                            <div class="card-body">
+                                <p class="m-0 fs-md fw-semibold">LYRICAL: Humraah | Malang | Aditya R K, Disha P Anil K
+                                    Kunal K |
+                                    Sachet T | Mohit S
+                                </p>
+                                <p class="m-0 fs-sm text-muted">T Series</p>
+                                <div class="d-flex justify-content-between">
+                                    <p class="m-0 text-muted">1.2M views</p>
+                                    <p class="m-0 text-muted">1 day ago</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+        </section>
+        <!-- END - VIDEOS ROW -->
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <!-- Initialize all tooltips -->
+    <script>
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+        const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    </script>
+
+    <!-- REACTION BUTTON -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const reactionButtons = document.querySelectorAll('.reaction_btn');
+
+            console.log(reactionButtons);
+
+            reactionButtons.forEach(button => {
+                button.addEventListener('click', function () {
+                    // optional if you use `event` parameter in the function
+                    // let target_button = event.target.closest('i') || this.querySelector('i');
+
+                    let reaction_icon = this.querySelector('i');
+
+                    if (reaction_icon.className.includes('bx-like')) {
+                        reaction_icon.className = reaction_icon.className.replace('bx-like', 'bxs-like');
+
+                        // get the dislike button
+                        let dislike_icon = reactionButtons[1].querySelector('i');
+
+                        if (dislike_icon.className.includes('bxs-dislike')) {
+                            dislike_icon.className = dislike_icon.className.replace(
+                                'bxs-dislike',
+                                'bx-dislike'
+                            );
+                        }
+
+                    } else if (reaction_icon.className.includes('bx-dislike')) {
+                        reaction_icon.className = reaction_icon.className.replace('bx-dislike', 'bxs-dislike');
+
+                        let like_icon = reactionButtons[0].querySelector('i');
+
+                        if (like_icon.className.includes('bxs-like')) {
+                            like_icon.className = like_icon.className.replace(
+                                'bxs-like',
+                                'bx-like'
+                            );
+                        }
+                    } else if (reaction_icon.className.includes('bxs-like')) {
+                        reaction_icon.className = reaction_icon.className.replace('bxs-like', 'bx-like');
+                    } else if (reaction_icon.className.includes('bxs-dislike')) {
+                        reaction_icon.className = reaction_icon.className.replace('bxs-dislike', 'bx-dislike');
+                    }
+
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,27 @@
+/* FONT SIZE */
+.fs_sm {
+    font-size: 0.8rem;
+}
+
+.fs_xs {
+    font-size: 0.7rem;
+}
+
+
+/* CARD */
+.yt-card:hover {
+    background-color: #f8f9fa;
+    transition: all 0.3s ease-in-out;
+}
+
+/* REACTION BUTTONS */
+.reaction_btn {
+    padding: 0.5rem 0.6rem;
+    cursor: pointer;
+    border-radius: 100%;
+}
+
+.reaction_btn:hover {
+    background-color: #f8f9fa;
+    transition: all 0.3s ease-in-out;
+}
